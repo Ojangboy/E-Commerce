@@ -1,0 +1,19 @@
+openapi: 3.0.3
+info:
+  title: 'Mini E-Commerce API - UAS WSA'
+  description: 'RESTful API untuk aplikasi toko online sederhana. Dibangun dengan Laravel + Sanctum.'
+  version: 1.0.0
+servers:
+  -
+    url: 'http://localhost'
+tags: []
+components:
+  securitySchemes:
+    default:
+      type: http
+      scheme: bearer
+      description: 'Dapatkan token dengan melakukan **Login** terlebih dahulu di endpoint `/api/auth/login`.'
+security:
+  -
+    default: []
+paths: []

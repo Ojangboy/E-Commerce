@@ -1,0 +1,27 @@
+{
+    "variable": [
+        {
+            "id": "baseUrl",
+            "key": "baseUrl",
+            "type": "string",
+            "name": "string",
+            "value": "http:\/\/localhost"
+        }
+    ],
+    "info": {
+        "name": "Mini E-Commerce API - UAS WSA",
+        "_postman_id": "e8bd0c09-2939-4bed-b43d-ea32dba84211",
+        "description": "RESTful API untuk aplikasi toko online sederhana. Dibangun dengan Laravel + Sanctum.",
+        "schema": "https:\/\/schema.getpostman.com\/json\/collection\/v2.1.0\/collection.json"
+    },
+    "item": [],
+    "auth": {
+        "type": "bearer",
+        "bearer": [
+            {
+                "key": "Authorization",
+                "type": "string"
+            }
+        ]
+    }
+}
